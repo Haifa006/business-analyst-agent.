@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated report outputs
+output/*.png
+output/*.md
+
+# IDE / OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
